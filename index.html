@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mobile Store </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">
+            📱 Mobile Store 
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#cart">Cart</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="header-actions">
+            <span id="cartCount">0</span>
+            <button id="themeBtn">🌙</button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+
+        <div class="hero-content">
+
+            <h1>Discover Premium Smartphones</h1>
+
+            <p>
+                Explore the latest smartphones from Apple,
+                Samsung, OnePlus and Realme.
+            </p>
+
+            <a href="#products" class="btn">
+                Shop Now
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- Products Section -->
+    <section id="products">
+
+        <h2>Our Products</h2>
+
+        <div class="controls">
+
+            <input
+                type="text"
+                id="search"
+                placeholder="Search smartphones..."
+            >
+
+            <select id="filter">
+
+                <option value="All">All Brands</option>
+
+                <option value="Apple">Apple</option>
+
+                <option value="Samsung">Samsung</option>
+
+                <option value="OnePlus">OnePlus</option>
+
+                <option value="Realme">Realme</option>
+
+            </select>
+
+        </div>
+
+        <div id="productGrid"></div>
+
+    </section>
+
+    <!-- Cart Section -->
+    <section id="cart">
+
+        <h2>Shopping Cart</h2>
+
+        <div id="cartItems"></div>
+
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+
+        <h2>About Us</h2>
+
+        <div class="about-box">
+
+            <p>
+                Mobile Store Pro is a modern online smartphone
+                catalog showcasing premium devices from the
+                world's leading brands.
+            </p>
+
+            <p>
+                Our goal is to provide a smooth shopping
+                experience using modern web technologies.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+
+        <h2>Contact Us</h2>
+
+        <div class="contact-box">
+
+            <p>📧 Email: support@mobilestorepro.com</p>
+
+            <p>📞 Phone: +91 9876543210</p>
+
+            <p>📍 Location: Vijayawada, Andhra Pradesh</p>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+
+        <p>
+            © 2026 Mobile Store Pro | All Rights Reserved
+        </p>
+
+    </footer>
+
+    <!-- Product Modal -->
+    <div id="productModal" class="modal">
+
+        <div class="modal-content">
+
+            <span class="close">&times;</span>
+
+            <img id="modalImage" alt="Product">
+
+            <h2 id="modalTitle"></h2>
+
+            <p id="modalBrand"></p>
+
+            <p id="modalPrice"></p>
+
+            <button id="modalCartBtn">
+                Add To Cart
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="products.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
